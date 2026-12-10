@@ -1,0 +1,8 @@
+COLLEGE PLACEMENT SUMMARY REPORT
+--------------------------------
+Total Students: 100
+Placed Students: 60
+Not Placed Students: 40
+Placement Percentage: 60.00%
+Average Package: 7.63 LPA
+Highest Package: 11.85 LPA

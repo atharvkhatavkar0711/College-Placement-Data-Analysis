@@ -1,0 +1,101 @@
+Student_ID,Student_Name,Department,CGPA,Skills,Placement_Status,Company,Package_LPA
+1001,Aarav Patil,IT,8.25,"Java, Communication Skills, Power BI, Excel",Placed,Capgemini,5.05
+1002,Anaya Shah,Computer,5.87,"HTML, Cyber Security",Not Placed,,0.0
+1003,Rohan More,Electronics,7.67,"HTML, Machine Learning, AutoCAD",Placed,Accenture,9.39
+1004,Isha Kulkarni,IT,6.7,"C++, JavaScript, CSS, SQL",Not Placed,,0.0
+1005,Vivaan Joshi,Computer,6.43,"C++, Java",Not Placed,,0.0
+1006,Sara Khan,Civil,7.04,"Java, C++, Cyber Security, Excel",Placed,Capgemini,10.23
+1007,Aditya Jadhav,Mechanical,6.76,"HTML, Power BI, Java, Python",Not Placed,,0.0
+1008,Myra Desai,Computer,8.34,"CSS, Machine Learning, Communication Skills",Placed,Infosys,10.67
+1009,Kabir Pawar,Mechanical,9.09,"Cyber Security, Communication Skills, Cloud Computing, Java",Placed,Cognizant,4.73
+1010,Diya Nair,Civil,8.12,"CSS, Communication Skills, Power BI",Placed,IBM,5.05
+1011,Arjun Mehta,Computer,7.89,"Cloud Computing, Python",Placed,Bosch,9.87
+1012,Saanvi Rao,Electronics,8.96,"JavaScript, HTML, Communication Skills, Machine Learning",Placed,Infosys,4.74
+1013,Reyansh Gupta,Civil,7.2,"CSS, SQL",Not Placed,,0.0
+1014,Aditi Sharma,Mechanical,6.56,"AutoCAD, C++, Cyber Security, Cloud Computing",Not Placed,,0.0
+1015,Ishaan Verma,IT,7.06,"Machine Learning, Java, Data Analysis, Python",Not Placed,,0.0
+1016,Kiara Singh,Civil,9.2,"Java, C++, Cloud Computing, AutoCAD",Placed,Wipro,10.09
+1017,Atharv Khatavkar,Computer,9.78,"Power BI, Java, Communication Skills, Excel",Placed,L&T,10.72
+1018,Anika Patil,Civil,8.73,"Machine Learning, Python",Placed,Cognizant,3.83
+1019,Omkar Shinde,Mechanical,9.6,"Data Analysis, SQL, Excel, Java",Not Placed,,0.0
+1020,Tanvi Kulkarni,IT,9.24,"JavaScript, Data Analysis",Placed,Persistent Systems,7.47
+1021,Siddharth Kale,Electronics,6.19,"AutoCAD, JavaScript",Not Placed,,0.0
+1022,Riya More,Mechanical,7.6,"Python, HTML",Placed,Cognizant,10.88
+1023,Vedant Joshi,Computer,9.28,"Machine Learning, Cloud Computing, Java, Excel",Not Placed,,0.0
+1024,Pooja Nair,IT,8.79,"Excel, Cloud Computing, AutoCAD",Placed,HCL,11.51
+1025,Yash Deshmukh,IT,7.32,"CSS, C++, Communication Skills, Data Analysis",Placed,L&T,9.75
+1026,Neha Pawar,Civil,7.11,"HTML, Cyber Security",Not Placed,,0.0
+1027,Samar Khan,IT,5.78,"Java, Power BI",Placed,L&T,4.92
+1028,Mira Shah,Computer,8.21,"HTML, CSS, Communication Skills, Machine Learning",Placed,TCS,10.71
+1029,Kunal Jadhav,IT,6.42,"Data Analysis, C++, HTML",Placed,Tata Motors,8.1
+1030,Avni Mehta,Mechanical,5.91,"C++, Machine Learning, Power BI",Not Placed,,0.0
+1031,Pranav Rao,Computer,5.73,"C++, Power BI",Not Placed,,0.0
+1032,Sia Gupta,IT,6.96,"HTML, Excel",Not Placed,,0.0
+1033,Manav Verma,Computer,7.43,"Data Analysis, Cloud Computing, Excel",Placed,Capgemini,7.06
+1034,Ira Singh,Electronics,5.92,"Java, Data Analysis",Not Placed,,0.0
+1035,Nikhil Kale,Civil,9.15,"SQL, C++",Placed,HCL,7.23
+1036,Sneha Shinde,Mechanical,5.51,"Power BI, Cyber Security, Data Analysis",Placed,Deloitte,10.02
+1037,Rahul Desai,IT,7.89,"AutoCAD, Power BI",Placed,Wipro,4.55
+1038,Kavya Sharma,Civil,7.83,"Cyber Security, Cloud Computing, Excel, SQL",Placed,TCS,3.26
+1039,Dhruv Patil,IT,5.74,"AutoCAD, Java",Not Placed,,0.0
+1040,Ritika More,Electronics,8.4,"AutoCAD, Cyber Security",Placed,Infosys,11.46
+1041,Harsh Joshi,Electronics,5.67,"Cyber Security, CSS, HTML",Placed,Persistent Systems,8.17
+1042,Ayesha Khan,Mechanical,8.38,"JavaScript, Data Analysis, Java",Placed,Capgemini,6.44
+1043,Soham Pawar,Electronics,5.54,"Java, Excel",Not Placed,,0.0
+1044,Anvi Nair,IT,6.42,"CSS, SQL, Machine Learning",Placed,Cognizant,10.9
+1045,Rudra Mehta,Electronics,9.09,"Communication Skills, Cloud Computing",Placed,Tata Motors,11.85
+1046,Palak Rao,Computer,7.88,"CSS, Java",Not Placed,,0.0
+1047,Aman Gupta,Electronics,9.33,"Power BI, JavaScript",Placed,Wipro,5.31
+1048,Tara Verma,Mechanical,6.38,"Machine Learning, CSS, Python, Java",Not Placed,,0.0
+1049,Sahil Singh,Computer,8.23,"JavaScript, Data Analysis",Not Placed,,0.0
+1050,Nisha Kale,IT,6.06,"Machine Learning, Excel, Power BI, C++",Not Placed,,0.0
+1051,Aarav Patil,Electronics,7.91,"Cloud Computing, JavaScript",Placed,IBM,11.12
+1052,Anaya Shah,Mechanical,8.0,"Cyber Security, JavaScript",Placed,Wipro,3.18
+1053,Rohan More,Electronics,6.4,"AutoCAD, Power BI, SQL",Placed,Infosys,6.05
+1054,Isha Kulkarni,IT,9.48,"Python, SQL, Power BI",Placed,Wipro,11.78
+1055,Vivaan Joshi,Civil,9.48,"Cloud Computing, Power BI, Data Analysis, HTML",Not Placed,,0.0
+1056,Sara Khan,Computer,6.65,"Cloud Computing, Python, Machine Learning",Not Placed,,0.0
+1057,Aditya Jadhav,Civil,6.46,"CSS, Cloud Computing, Data Analysis",Not Placed,,0.0
+1058,Myra Desai,Mechanical,9.25,"Cloud Computing, Java, Data Analysis",Placed,Persistent Systems,4.58
+1059,Kabir Pawar,Civil,6.7,"Cloud Computing, Excel, JavaScript, Python",Not Placed,,0.0
+1060,Diya Nair,IT,6.0,"CSS, Python, Java, AutoCAD",Not Placed,,0.0
+1061,Arjun Mehta,Electronics,7.37,"C++, AutoCAD",Placed,Cognizant,6.81
+1062,Saanvi Rao,Electronics,6.32,"Power BI, Cyber Security, Cloud Computing, Communication Skills",Placed,Tech Mahindra,2.82
+1063,Reyansh Gupta,Mechanical,6.35,"JavaScript, Communication Skills, Java, Power BI",Not Placed,,0.0
+1064,Aditi Sharma,Civil,9.37,"CSS, Excel, SQL, HTML",Placed,Persistent Systems,6.56
+1065,Ishaan Verma,IT,7.31,"AutoCAD, CSS, C++, Excel",Not Placed,,0.0
+1066,Kiara Singh,Electronics,9.09,"Communication Skills, JavaScript, Machine Learning, Data Analysis",Placed,Accenture,6.75
+1067,Atharv Khatavkar,IT,7.4,"Java, CSS, Excel, Communication Skills",Placed,HCL,10.1
+1068,Anika Patil,IT,8.22,"CSS, HTML, Data Analysis, Cloud Computing",Placed,Bosch,11.56
+1069,Omkar Shinde,Computer,6.13,"C++, Communication Skills, AutoCAD",Placed,HCL,8.42
+1070,Tanvi Kulkarni,Civil,6.34,"HTML, SQL, Communication Skills",Not Placed,,0.0
+1071,Siddharth Kale,Computer,8.46,"HTML, SQL, Data Analysis",Not Placed,,0.0
+1072,Riya More,Computer,9.62,"SQL, Data Analysis, Machine Learning",Placed,TCS,7.93
+1073,Vedant Joshi,Electronics,8.37,"Data Analysis, Machine Learning, AutoCAD",Not Placed,,0.0
+1074,Pooja Nair,Civil,9.0,"Machine Learning, SQL, Power BI, Cyber Security",Not Placed,,0.0
+1075,Yash Deshmukh,Electronics,7.44,"Communication Skills, HTML, CSS",Placed,Bosch,8.67
+1076,Neha Pawar,Mechanical,7.39,"Java, SQL, Cloud Computing, HTML",Placed,Accenture,5.3
+1077,Samar Khan,Civil,7.15,"Excel, Machine Learning, C++",Placed,Accenture,3.39
+1078,Mira Shah,Civil,5.77,"Power BI, Python, Data Analysis, AutoCAD",Not Placed,,0.0
+1079,Kunal Jadhav,Civil,7.14,"Excel, Power BI, Cloud Computing",Placed,Cognizant,5.55
+1080,Avni Mehta,Mechanical,7.85,"Machine Learning, Python, C++",Placed,Accenture,7.29
+1081,Pranav Rao,Civil,6.95,"SQL, Cloud Computing, Machine Learning, Cyber Security",Not Placed,,0.0
+1082,Sia Gupta,Computer,9.72,"Communication Skills, C++",Placed,Tech Mahindra,8.25
+1083,Manav Verma,Computer,6.08,"C++, JavaScript, HTML",Not Placed,,0.0
+1084,Ira Singh,Civil,7.46,"Cloud Computing, Java, Machine Learning",Placed,Tech Mahindra,5.36
+1085,Nikhil Kale,Mechanical,5.58,"Communication Skills, Java",Not Placed,,0.0
+1086,Sneha Shinde,IT,8.86,"Cloud Computing, Python",Placed,Deloitte,3.09
+1087,Rahul Desai,Electronics,8.17,"Machine Learning, Power BI",Placed,HCL,8.96
+1088,Kavya Sharma,Computer,6.6,"CSS, Java",Placed,Tata Motors,8.39
+1089,Dhruv Patil,Electronics,7.99,"Cyber Security, C++, Cloud Computing, Power BI",Not Placed,,0.0
+1090,Ritika More,IT,6.35,"Power BI, Data Analysis",Not Placed,,0.0
+1091,Harsh Joshi,Computer,6.8,"Data Analysis, Python, JavaScript, Excel",Not Placed,,0.0
+1092,Ayesha Khan,Computer,7.34,"Cloud Computing, Machine Learning, Java",Placed,L&T,8.76
+1093,Soham Pawar,IT,7.36,"SQL, Power BI, Excel",Placed,Bosch,7.03
+1094,Anvi Nair,Civil,9.65,"C++, Cloud Computing, Power BI",Placed,Deloitte,11.26
+1095,Rudra Mehta,Computer,8.05,"Cyber Security, Machine Learning, HTML",Placed,Accenture,10.44
+1096,Palak Rao,Computer,8.73,"Cloud Computing, JavaScript, SQL",Placed,Persistent Systems,6.29
+1097,Aman Gupta,Electronics,7.6,"Cyber Security, CSS, Excel, Python",Placed,Capgemini,5.93
+1098,Tara Verma,Civil,7.72,"Data Analysis, HTML, Power BI, Machine Learning",Placed,Accenture,9.42
+1099,Sahil Singh,Mechanical,8.28,"C++, Power BI",Placed,Deloitte,2.96
+1100,Nisha Kale,Mechanical,6.55,"Excel, Cyber Security, JavaScript",Not Placed,,0.0
